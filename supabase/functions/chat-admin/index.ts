@@ -913,7 +913,9 @@ async function awaitingTeam(db: any, ids: string[]) {
 // scripts/supabase-zoho-leads.sql.
 const ZOHO_ACCOUNTS = "https://accounts.zoho.in";
 const ZOHO_API = "https://www.zohoapis.in/crm/v5";
-const ZOHO_CRM = "https://crm.zoho.in/crm";
+// Names the company org: without it Zoho opens the viewer's default org,
+// which may be a different (e.g. expired trial) CRM on their login.
+const ZOHO_CRM = "https://crm.zoho.in/crm/org60020261231";
 const LEAD_TAG = "ware-ai-chat";
 // Every lead sent from the Chats page (Zoho's Lead Source picklist).
 const LEAD_SOURCE = "Website Bot";
