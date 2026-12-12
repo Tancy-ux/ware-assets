@@ -51,6 +51,8 @@ const saved = spawnSync(
     "supabase",
     "secrets",
     "set",
+    // Supabase CLI 3+ asks to confirm, but stdout is hidden here.
+    "--yes",
     `ZOHO_CLIENT_ID=${id}`,
     `ZOHO_CLIENT_SECRET=${secret}`,
     `ZOHO_REFRESH_TOKEN=${data.refresh_token}`,
